@@ -1,3 +1,5 @@
+
+
 ﻿# 工业软件代码研发 Skill
 
 > 专为工业软件开发者设计的 Cursor AI Skill，深度覆盖 CAD/CAM/CAE/EDA/仿真/可视化全技术域，提供开源库集成指导、源码分析、架构设计与工程实践。
@@ -435,7 +437,7 @@ claude -p "@SKILL.md @references/open-source-libraries.md 为 BRepAlgoAPI_Fuse�
 ## 项目结构
 
 ```
-industrial-software-dev/
+industrial-software-dev-skill/
 ├── SKILL.md                        # Skill 主文件（Cursor & Claude Code 通用入口）
 ├── README.md                       # 本文档
 └── references/                     # 深度参考文档库
@@ -519,4 +521,3 @@ industrial-software-dev/
 <p align="center">
 如果本项目对你有帮助，欢迎 Star 支持！
 </p>
-
